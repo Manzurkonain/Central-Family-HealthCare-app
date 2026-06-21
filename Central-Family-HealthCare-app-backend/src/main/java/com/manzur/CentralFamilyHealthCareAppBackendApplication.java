@@ -1,4 +1,4 @@
-package com.manzur.centralfamilyhealthcareappbackend;
+package com.manzur;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
